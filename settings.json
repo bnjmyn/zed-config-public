@@ -1,0 +1,66 @@
+{
+  //======== GENERAL ========//
+  "disable_ai": true,
+  "telemetry": {
+    "diagnostics": true,
+    "metrics": true,
+    "anthropic_retention": false
+  },
+
+  //======== VISUALS ========//
+  "accessible_mode": true,
+  "buffer_font_family": "Zed Plex Mono",
+  "buffer_font_size": 13.0,
+  "buffer_line_height": "standard",
+  "icon_theme": "Zed (Default)",
+  "prettier": { "allowed": true },
+  "text_rendering_mode": "platform_default",
+  "theme": "VS Code Dark Modern",
+  "ui_font_size": 16.0,
+
+  //========= EDITOR ========//
+  "always_treat_brackets_as_autoclosed": true,
+  "cli_default_open_behavior": "existing_window",
+  "code_lens": "menu",
+  "ensure_final_newline_on_save": false,
+  "extend_comment_on_newline": false,
+  "focus_follows_mouse": {
+    "enabled": false,
+    "debounce_ms": 67
+  },
+  "format_on_save": "off",
+  "helix_mode": false,
+  "minimap": { "show": "always", },
+  "remove_trailing_whitespace_on_save": false,
+  "scrollbar": { "show": "always", },
+  "vim_mode": true,
+  
+  //========= SHELL =========//
+  "terminal": {
+    "shell": "system",
+  },
+
+  //========== LSP ==========//
+  "document_folding_ranges": "on",
+  "enable_language_server": true,
+  "file_types": {
+    "XML": ["*.xml", "*.xaml"],
+  },
+  "languages": {
+    "CSharp": {
+      "language_servers": ["!csharp-ls", "roslyn", "!omnisharp", "..."],
+      },
+  },
+
+  //========== GIT ==========//
+  "git": {
+    "date_format": "locale",
+    "enable_diff": true,
+    "enable_status": true,
+    "inline_blame": {
+      "show_commit_summary": true,
+      "date_style": "absolute",
+      "enabled": false
+    },
+  },
+}
