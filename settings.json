@@ -45,7 +45,12 @@
   "languages": {
     "CSharp": {
       "language_servers": ["!csharp-ls", "roslyn", "!omnisharp", "..."],
-      },
+    },
+    "Rust": {
+      "ensure_final_newline_on_save": true,
+      "format_on_save": "on",
+      "remove_trailing_whitespace_on_save": true,
+    },
   },
 
   //========== GIT ==========//
