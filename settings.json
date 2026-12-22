@@ -35,20 +35,6 @@
   "remove_trailing_whitespace_on_save": false,
   "scrollbar": { "show": "always", },
   "vim_mode": true,
-  
-  //========= SHELL =========//
-  "linux": {
-    "terminal":{
-      "shell": "system",
-    },
-  },
-  "windows": {
-    "terminal": {
-      "shell": {
-        "program": "C:\\Program Files\\Git\\bin\\bash.exe"
-      },
-    },
-  },
 
   //========== LSP ==========//
   "document_folding_ranges": "on",
@@ -71,6 +57,18 @@
       "show_commit_summary": true,
       "date_style": "absolute",
       "enabled": false
+    },
+  },
+  
+  //======= OVERRIDES =======//
+  "windows": {
+    "buffer_font_family": "Cascadia Mono",
+    "buffer_font_size": 13.0,
+    "ui_font_size": 16.0,
+    "terminal": {
+      "shell": {
+        "program": "C:\\Program Files\\Git\\bin\\bash.exe"
+      },
     },
   },
 }
